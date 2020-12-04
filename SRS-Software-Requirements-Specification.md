@@ -1,51 +1,4 @@
 ![](https://wallup.net/wp-content/uploads/2018/09/30/455934-under-construction-sign-work-computer-humor-funny-text-maintenance-wallpaper-website-web-748x561.jpg)
-<table>
-<caption><b>Requirements-Website</b></caption>
-  <tr>
-    <th><h3>Requirement</h3></th>
-    <th><h3>Description</h3></th>
-  </tr>
-
-  <tr>
-    <td>Browser Support</td>
-    <td>The website will support all the main browsers:Microsoft Edge,Safari,Chrome,Firefox.</td>
-  </tr>
-
-  <tr>
-    <td>Avilablity</td>
-    <td>The website will be available 24/7.</td>
-  </tr>
-
-  <tr>
-    <td>The number of users who can sign up</td>
-    <td>Max 100.</td>
-  </tr>
-  
-<tr>
-    <td>Only Admins can access the website</td>
-    <td>The site can only be accessed after authintication</td>
-</tr>
-
-
-<tr>
-    <td>Seperation bewtween quiz questions</td>
-    <td>There will be a clear separations between the quiz sections.</td>
-</tr>
-
-
-
-<tr>
-    <td>Support for viewing grade</td>
-    <td>After taking the quiz,the user will be able to see his grade,American question immediately,other questions will take time. </td>
-</tr>
-
-<tr>
-    <td>Recording size</td>
-    <td>up to 20mb.</td>
-</tr>
-
-</table>
-
 
 <table>
 <caption><b>Requirements-Application</b></caption>
@@ -107,6 +60,55 @@ providing further details about it.
     <td>The admin will be able to view logs,any change and update to the data will be displayed</td>
   </tr>
 </table>
+
+<table>
+<caption><b>Requirements-Website</b></caption>
+  <tr>
+    <th><h3>Requirement</h3></th>
+    <th><h3>Description</h3></th>
+  </tr>
+
+  <tr>
+    <td>Browser Support</td>
+    <td>The website will support all the main browsers:Microsoft Edge,Safari,Chrome,Firefox.</td>
+  </tr>
+
+  <tr>
+    <td>Avilablity</td>
+    <td>The website will be available 24/7.</td>
+  </tr>
+
+  <tr>
+    <td>The number of users who can sign up</td>
+    <td>Max 100.</td>
+  </tr>
+  
+<tr>
+    <td>Only Admins can access the website</td>
+    <td>The site can only be accessed after authintication</td>
+</tr>
+
+
+<tr>
+    <td>Seperation bewtween quiz questions</td>
+    <td>There will be a clear separations between the quiz sections.</td>
+</tr>
+
+
+
+<tr>
+    <td>Support for viewing grade</td>
+    <td>After taking the quiz,the user will be able to see his grade,American question immediately,other questions will take time. </td>
+</tr>
+
+<tr>
+    <td>Recording size</td>
+    <td>up to 20mb.</td>
+</tr>
+
+</table>
+
+
 
 
 
