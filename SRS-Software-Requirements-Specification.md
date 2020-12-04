@@ -1,7 +1,7 @@
 ![](https://wallup.net/wp-content/uploads/2018/09/30/455934-under-construction-sign-work-computer-humor-funny-text-maintenance-wallpaper-website-web-748x561.jpg)
 
 <table>
-<caption><b>Requirements-Application</b></caption>
+<caption><b>Requirements-Website</b></caption>
   <tr>
     <th><h3>Requirement</h3></th>
     <th><h3>Description</h3></th>
@@ -16,6 +16,13 @@
     <td>Avilablity</td>
     <td>The website will be available 24/7.</td>
   </tr>
+
+<tr>
+    <td>Only Admins can access the website</td>
+    <td>The site can only be accessed after authentication</td>
+</tr>
+
+
 
   <tr>
     <td>The website will contain information about the buisniess</td>
@@ -62,50 +69,50 @@ providing further details about it.
 </table>
 
 <table>
-<caption><b>Requirements-Website</b></caption>
+<caption><b>Requirements-Application</b></caption>
   <tr>
     <th><h3>Requirement</h3></th>
     <th><h3>Description</h3></th>
   </tr>
 
   <tr>
-    <td>Browser Support</td>
-    <td>The website will support all the main browsers:Microsoft Edge,Safari,Chrome,Firefox.</td>
+    <td>Log In by phone number and pass</td>
+    <td>The users(workers) will be able to log in by providing their phone number and pass</td>
   </tr>
 
   <tr>
     <td>Avilablity</td>
-    <td>The website will be available 24/7.</td>
+    <td>The application will be available 24/7.</td>
   </tr>
 
-  <tr>
-    <td>The number of users who can sign up</td>
-    <td>Max 100.</td>
-  </tr>
-  
+
 <tr>
-    <td>Only Admins can access the website</td>
-    <td>The site can only be accessed after authintication</td>
+    <td>The App will allow to create reports</td>
+    <td>The users(workers) will able to create a report regarding their day on the project and update them.</td>
 </tr>
 
 
 <tr>
-    <td>Seperation bewtween quiz questions</td>
-    <td>There will be a clear separations between the quiz sections.</td>
+    <td>The main page will manage Worker information,working hours and schedule </td>
+    <td>The users(workers) will able to update their personal information and report how many hours they worked on a given day
+they can also view their work schedule.</td>
 </tr>
-
-
-
 <tr>
-    <td>Support for viewing grade</td>
-    <td>After taking the quiz,the user will be able to see his grade,American question immediately,other questions will take time. </td>
+    <td>The App will allow to create reports</td>
+    <td>The users(workers) will able to create a report regarding their day on the project and update them.</td>
 </tr>
-
 <tr>
-    <td>Recording size</td>
-    <td>up to 20mb.</td>
+    <td>The App will be share the same database as the website(the one the admin are managing)</td>
+    <td>The application will be synced with the website they must have the up to date data.</td>
 </tr>
-
+<tr>
+    <td>The App will be give special access to admin and normal workers</td>
+    <td>Only Admin can view "admin" pages</td>
+</tr>
+<tr>
+    <td>The App will be update the reports and mission submitted by the admin</td>
+    <td>The users(workers) will able to view the tasks and projects the admin submitted to them.</td>
+</tr>
 </table>
 
 
