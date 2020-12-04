@@ -1,7 +1,7 @@
 ![](https://github.com/ahmad212o/hashmalie/blob/main/UseCases-Page.png?raw=true)
 ![](https://wallup.net/wp-content/uploads/2018/09/30/455934-under-construction-sign-work-computer-humor-funny-text-maintenance-wallpaper-website-web-748x561.jpg)
 <table>
-<caption><b>Use Cases-WEB</b></caption>
+<caption><b>Use Cases-Website</b></caption>
 <tr>
     <th><h3>Use Case</h3></th>
     <th><h3>Description</h3></th>
@@ -41,47 +41,31 @@
 </tr>
 </table>
 <table>
-<caption><b>Use Cases-APP</b></caption>
+<caption><b>Use Cases-Application</b></caption>
 <tr>
     <th><h3>Use Case</h3></th>
     <th><h3>Description</h3></th>
   </tr>
   <tr>
     <td><b>Log-in</b></td>
-    <td><b>The Admin will be able to sign in to the site.</td>
+    <td><b>The Users(workers) will be able to sign in to the site.</td>
   </tr>
 
   <tr>
-    <td><b>View Company Information</b></td>
-    <td><b>The Admin will be abloe to view and modify company information.</b></td>
+    <td><b>Report Work Hours</b></td>
+    <td><b>The Users(workers) will be able to report how many hours they worked during a given day</b></td>
   </tr>
   <tr>
-    <td><b>Manage Workers</b></td>
-    <td><b>The Admin will be able to update workers details and add more workers.</b></td>
+    <td><b>Update Personal Information</b></td>
+    <td><b>The Users(workers) will be able to update their personal inormation such as address and contact information </b></td>
   </tr>
 <tr>
-    <td><b>Listen to recording</b></td>
-    <td><b>Both Admin and Users will be able to listen to posted recording.</b></td>
-</tr>
-<tr>
-    <td><b>Schedule Management</b></td>
-    <td><b>Both Admin and Users will be able to Contact each others.</b></td>
+    <td><b>View Reports</b></td>
+    <td><b>The Users(workers) will be able to view their manager or other workers reports and add their own report</b></td>
 </tr>
 
 <tr>
-    <td><b>Verify Password</td>
-    <td><b>The Database will check if the password entered is valid. </b></td>
-</tr>
-<tr>
-    <td><b>Display Login Error</b></td>
-    <td><b>In case of a login error,an error message will be displayed accordingly.</b></td>
-</tr>
-<tr>
-    <td><b>Registration</b></td>
-    <td><b>Sign up for a new account.</b></td>
-</tr>
-<tr>
-    <td><b>Modify Exam</b></td>
-    <td><b>The Admin will be able to modify the posted exam questions.</b></td>
+    <td><b>View Tasks</td>
+    <td><b>The Users(workers) will be able to view the mission submitted by their Employeer </b></td>
 </tr>
 </table>
