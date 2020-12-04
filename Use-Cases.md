@@ -28,7 +28,7 @@
 </tr>
 <tr>
     <td><b>Check Financial Data</b></td>
-    <td><b>The Admin will be able to check and print financial results</b></td>
+    <td><b>The Admin will be able to check and print financial results.</b></td>
 </tr>
 <tr>
     <td><b>Create Price Quotation</b></td>
@@ -52,20 +52,20 @@
 
   <tr>
     <td><b>Report Work Hours</b></td>
-    <td><b>The Users(workers) will be able to report how many hours they worked during a given day</b></td>
+    <td><b>The Users(workers) will be able to report how many hours they worked during a given day.</b></td>
   </tr>
   <tr>
     <td><b>Update Personal Information</b></td>
-    <td><b>The Users(workers) will be able to update their personal inormation such as address and contact information </b></td>
+    <td><b>The Users(workers) will be able to update their personal inormation such as address and contact information. </b></td>
   </tr>
 <tr>
     <td><b>View Reports</b></td>
-    <td><b>The Users(workers) will be able to view their manager or other workers reports and add their own report</b></td>
+    <td><b>The Users(workers) will be able to view their manager or other workers reports and add their own report.</b></td>
 </tr>
 
 <tr>
     <td><b>View Tasks</td>
-    <td><b>The Users(workers) will be able to view the mission submitted by their Employeer </b></td>
+    <td><b>The Users(workers) will be able to view the mission submitted by their Employeer. </b></td>
 </tr>
 </table>
 
